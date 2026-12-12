@@ -14,7 +14,9 @@
   --font-mono: 'JetBrains Mono', monospace;
 }
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -120,13 +122,14 @@ body {
   max-width: 860px;
 }
 
+.hero h1 .hero-highlight,
 .hero-highlight {
-  color: var(--accent);
+  color: #38d996;
   opacity: 1;
-  background: none;
+  background: transparent;
   -webkit-background-clip: border-box;
   background-clip: border-box;
-  -webkit-text-fill-color: currentColor;
+  -webkit-text-fill-color: #38d996;
 }
 
 .hero-sub {
