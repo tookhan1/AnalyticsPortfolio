@@ -1,93 +1,57 @@
-/* From the :root element you can easily change the colors of the design, its size and so on. */
 :root {
-
-  /* You can change the font family in the whole design here. (You need to add the font family to the codes.) */
-  --font_family: 'Inter', sans-serif;
-
-  /* You can change the font size here, is proportional to all texts. */
+  --font_family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   --font_size: 16px;
 
-  /* You can change the background color by typing the color code. (If you do not enter a background-image image, the background-color will be active.) */
-  --background_color: #000;
-  --background_image: url("../img/wallpaper.png");
+  /* Matches your main AnalyticsPortfolio dark-slate aesthetic */
+  --bg_gradient: radial-gradient(circle at top, #28323e 0%, #161b22 55%, #0f1318 100%);
+  --card_bg: rgba(30, 37, 45, 0.78);
+  --card_border: rgba(255, 255, 255, 0.10);
+  --card_hover_border: #6ee7b7;
 
-  /* You can change the frame thickness and color of the picture by typing the number of pixels and the color code. */
-  --image_border_color: #1f232e;
+  --image_border_color: rgba(110, 231, 183, 0.45);
   --image_border_px: 3px;
+  --image_width: 124px;
+  --image_height: 124px;
 
-  /* You can change the width and size of the picture by typing the number of pixels. */
-  --image_width: 140px;
-  --image_height: 140px;
-
-  /* You can change the colors of the title and description section by typing the color codes. */
-  --title_color: #fff;
-  --description_color: #fff;
-
-  /* You can change the colors of social media icons by changing the color code. */
-  --svg_color: #fff;
-
-  /* You can change the background, text color and active color of the menu by changing the color codes. */
-  --menu_background_color: #1d1e24;
-  --menu_text_color: #fff;
-  --menu_active_text_color: #d7e04f;
-
-  /* You can change the button's background, text color and active color by changing the color codes. */
-  --button_background_color: #1d1e24;
-  --button_text_color: #fff;
-  --button_text_hover_color: #d7e04f;
-
-  /* You can change the background, text color and active color of the text field by changing the color codes. */
-  --textarea_background_color: #1d1e24;
-  --textarea_text_color: #fff;
-  --textarea_link_text_color: #d7e04f;
-
-  /* You can change the background, text color and active color of the footer area by changing the color codes. */
-  --footer_background_color: #1d1e24;
-  --footer_text_color: #fff;
-  --footer_link_text_color: #d7e04f;
+  --title_color: #f8fafc;
+  --description_color: #cbd5e1;
+  --accent_color: #6ee7b7; /* Clean modern mint-emerald accent */
+  --svg_color: #e2e8f0;
 }
-
-/* Basic Codes */
 
 body {
   font: var(--font_size) var(--font_family);
   font-weight: 400;
-  line-height: 1.5;
-  background: var(--background_color) var(--background_image) no-repeat center;
+  line-height: 1.6;
+  background: var(--bg_gradient);
+  color: var(--title_color);
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  flex-wrap: wrap;
+  align-items: center;
+  padding: 2rem 1rem;
 }
 
 .flex_column_center {
   display: flex;
   flex-direction: column;
-  flex-wrap: wrap;
   justify-content: center;
   align-items: center;
 }
 
-.flex_row_center {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-}
-
+.flex_row_center,
 .flex_no_wrap_row_center {
   display: flex;
   flex-direction: row;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   justify-content: center;
   align-items: center;
+  gap: 0.75rem;
 }
 
-/* Logo, Title and Description Codes */
-
+/* Header & Profile */
 .header_img {
-  padding-top: 1em;
+  padding-top: 0.5rem;
 }
 
 .header_img img {
@@ -95,176 +59,189 @@ body {
   width: var(--image_width);
   border: var(--image_border_px) solid var(--image_border_color);
   border-radius: 50%;
-  margin-bottom: 0.5em;
+  object-fit: cover;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+  margin-bottom: 0.75rem;
+}
+
+.header_text {
+  text-align: center;
+  max-width: 600px;
 }
 
 .header_text h1 {
   color: var(--title_color);
-  font-size: 2em;
+  font-size: 1.85rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
 }
 
 .header_text h2 {
   color: var(--description_color);
-  font-size: 1.5em;
+  font-size: 1rem;
+  font-weight: 400;
+  margin-top: 0.25rem;
 }
 
-/* Social Media Icons Codes */
-
+/* Social Icons */
 .header_svg_list {
-  padding-top: 1em;
+  padding-top: 1rem;
+  gap: 1rem;
 }
 
 .header_svg_item {
-  width: 2.1em;
-  height: 2.1em;
-  cursor: pointer;
+  width: 2.25rem;
+  height: 2.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--card_bg);
+  border: 1px solid var(--card_border);
+  transition: transform 0.18s ease, border-color 0.18s ease;
 }
 
-.header_svg_item + .header_svg_item {
-  margin-left: 1em;
+.header_svg_item:hover {
+  transform: translateY(-2px);
+  border-color: var(--card_hover_border);
 }
 
 .header_svg_item svg {
+  width: 1.1rem;
+  height: 1.1rem;
   fill: var(--svg_color);
 }
 
-/* Menu Codes */
-
-#header_nav_menu_item_1 {
-  color: var(--menu_active_text_color);
-}
-
-#header_nav_menu_item_2,
-#header_nav_menu_item_3 {
-  color: var(--menu_text_color);
-}
-
-
+/* Navigation Pills */
 .header_nav_menu_list {
-  padding-top: 1em;
-  margin-left: 1em;
-  margin-right: 1em;
+  padding-top: 1.25rem;
+  gap: 0.5rem;
 }
 
 .header_nav_menu_item {
-  color: var(--menu_text_color);
-  background-color: var(--menu_background_color);
-  text-align: center;
-  list-style-type: none;
+  color: var(--description_color);
+  background-color: var(--card_bg);
+  border: 1px solid var(--card_border);
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
   cursor: pointer;
-  padding: 0.5em;
-  border-radius: 0.3em;
-  cursor: pointer;
-  transition: 0.10s ease;
-  font-size: 1.1em;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.18s ease;
 }
 
-.header_nav_menu_item + .header_nav_menu_item {
-  margin-left: 0.4em;
+#header_nav_menu_item_1 {
+  color: var(--accent_color);
+  border-color: var(--card_hover_border);
 }
 
-/* Menu Container Codes */
-
+/* Main Link Cards */
 main {
+  width: 100%;
+  max-width: 600px;
   margin-bottom: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
-#main_section_container_2, #main_section_container_3 {
- display: none;
+#main_section_container_2,
+#main_section_container_3 {
+  display: none;
 }
 
 .main_a_item {
-  margin-top: 1em;
+  width: 100%;
+  margin-top: 0.85rem;
   text-decoration: none;
 }
 
 .main_text_item {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--button_text_color);
-  background-color: var(--button_background_color);
-  width: 41em;
-  margin-top: 1em;
-  padding: 0.8em;
-  border-radius: 0.3em;
-  min-height: 3.7em;
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.6rem 1rem;
+  color: var(--description_color);
+  font-size: 0.92rem;
   text-align: center;
+  background: transparent;
+  border: none;
 }
 
 .main_button_item {
-  color: var(--button_text_color);
-  background-color: var(--button_background_color);
-  width: 41em;
-  border-radius: 1em;
-  min-height: 3.7em;
+  width: 100%;
+  min-height: 3.4rem;
+  padding: 0.85rem 1.25rem;
+  color: var(--title_color);
+  background: var(--card_bg);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--card_border);
+  border-radius: 0.75rem;
+  font-size: 0.98rem;
+  font-weight: 500;
   text-align: center;
   cursor: pointer;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
 }
 
 .main_small_button_list {
+  width: 100%;
   display: flex;
   flex-direction: row;
+  gap: 0.75rem;
+  margin-top: 0.85rem;
 }
 
 .main_small_a_item {
-  margin-top: 1em;
+  flex: 1;
   text-decoration: none;
-}
-
-.main_small_a_item + .main_small_a_item {
-  margin-left: 10px;
-}
-
-.main_small_button_item:hover,
-.main_button_item:hover {
-  color: var(--button_text_hover_color);
-  transform: scale(1.02);
-  transition: 0.10s ease;
 }
 
 .main_small_button_item {
-  color: var(--button_text_color);
-  background-color: var(--button_background_color);
-  width: calc(41em / 2 - 5px);
-  border-radius: 1em;
-  min-height: 3.7em;
+  width: 100%;
+  min-height: 3.4rem;
+  padding: 0.85rem 1rem;
+  color: var(--title_color);
+  background: var(--card_bg);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--card_border);
+  border-radius: 0.75rem;
+  font-size: 0.95rem;
+  font-weight: 500;
   text-align: center;
   cursor: pointer;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
 }
 
-/* Footer Codes */
+.main_button_item:hover,
+.main_small_button_item:hover {
+  color: var(--accent_color);
+  border-color: var(--card_hover_border);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+}
 
+/* Footer */
 .footer_div_item {
-  color: var(--footer_text_color);
-  background: var(--footer_background_color);
-  padding: 1em;
-  margin-top: 1.5em;
+  color: var(--description_color);
+  background: transparent;
+  font-size: 0.88rem;
+  padding: 1rem;
+  margin-top: 2rem;
+  text-align: center;
 }
 
 .footer_a_item {
-  color: var(--footer_link_text_color);
+  color: var(--accent_color);
   text-decoration: none;
+  font-weight: 500;
 }
 
-/* Responsive Codes */
+.footer_a_item:hover {
+  text-decoration: underline;
+}
 
-@media (max-width: 768px) { 
-  .main_text_item {
-    width: 92vw;
+@media (max-width: 640px) {
+  .main_small_button_list {
+    flex-direction: column;
   }
-
-  .main_small_button_item {
-    width: calc(92vw / 2 - 5px);;
-  }
-
-  .main_button_item {
-    width: 92vw;
-  }
-  
-  .header_h_item {
-    width: 92vw;
-    text-align: center;
-  }
-  
 }
