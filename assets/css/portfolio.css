@@ -1,4 +1,11 @@
 @font-face {
+  font-family: "Syne";
+  src: url("../fonts/syne.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+}
+
+@font-face {
   font-family: "Mona Sans";
   src: url("../fonts/mona-sans.woff2") format("woff2");
   font-weight: 200 900;
@@ -8,13 +15,13 @@
 
 :root {
   color-scheme: dark;
-  --ink: #0b1520;
-  --panel: #111f2d;
-  --stage: #1a2d3f;
-  --line: #26394b;
-  --text: #f0f4f7;
-  --muted: #a5b5c3;
-  --ice: #9fcdf0;
+  --ink: #0a0713;
+  --panel: #120d1f;
+  --stage: #1d1631;
+  --line: #2b2244;
+  --text: #f4f1fb;
+  --muted: #aea5c5;
+  --violet: #bba8ff;
   --pass: #83d6b0;
 
   --gutter: clamp(1.25rem, 5vw, 5rem);
@@ -43,9 +50,9 @@ body {
   line-height: 1.6;
   color: var(--text);
   background:
-    radial-gradient(60rem 40rem at 62% -4rem, rgb(47 106 153 / 26%), transparent 70%),
-    radial-gradient(46rem 38rem at 100% 62rem, rgb(38 78 138 / 24%), transparent 70%),
-    radial-gradient(50rem 44rem at -8% 120rem, rgb(47 106 153 / 18%), transparent 70%),
+    radial-gradient(60rem 40rem at 62% -4rem, rgb(98 62 205 / 24%), transparent 70%),
+    radial-gradient(46rem 38rem at 100% 62rem, rgb(128 52 176 / 16%), transparent 70%),
+    radial-gradient(50rem 44rem at -8% 120rem, rgb(98 62 205 / 16%), transparent 70%),
     var(--ink);
   -webkit-font-smoothing: antialiased;
 }
@@ -71,7 +78,7 @@ a {
 }
 
 :focus-visible {
-  outline: 2px solid var(--ice);
+  outline: 2px solid var(--violet);
   outline-offset: 4px;
   border-radius: 4px;
 }
@@ -85,9 +92,10 @@ h3 {
 
 h1,
 h2 {
-  font-weight: 560;
+  font-family: "Syne", "Mona Sans", sans-serif;
+  font-weight: 600;
   line-height: 1.12;
-  letter-spacing: -0.022em;
+  letter-spacing: -0.02em;
 }
 
 .wrap {
@@ -164,9 +172,9 @@ h2 {
 }
 
 .topbar .brand {
-  font-size: 1.0625rem;
-  font-weight: 650;
-  font-stretch: 112%;
+  font-family: "Syne", "Mona Sans", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
   color: var(--text);
 }
 
@@ -190,18 +198,17 @@ h2 {
 .chips li {
   padding: 0.25rem 0.8rem;
   font-size: 0.95rem;
-  color: #c5d2dd;
-  border: 1px solid #2d4358;
+  color: #cfc8e0;
+  border: 1px solid #392e59;
   border-radius: 99px;
 }
 
 .intro h1 {
   margin-top: 1.25rem;
-  font-size: clamp(3.1rem, 6.3vw, 5.75rem);
-  font-weight: 420;
-  font-stretch: 110%;
+  font-size: clamp(3rem, 5.9vw, 5.6rem);
   line-height: 1;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.035em;
+  white-space: nowrap;
 }
 
 .intro .lead-line {
@@ -210,7 +217,7 @@ h2 {
   font-size: clamp(1.3rem, 1.9vw, 1.65rem);
   font-weight: 500;
   line-height: 1.35;
-  color: var(--ice);
+  color: var(--violet);
 }
 
 .intro-text > p {
@@ -223,14 +230,14 @@ h2 {
   display: block;
   overflow: hidden;
   text-decoration: none;
-  background: #08111a;
+  background: #07050e;
   border: 1px solid var(--line);
   border-radius: 24px;
   transition: border-color 0.2s;
 }
 
 .exhibit:hover {
-  border-color: #54789a;
+  border-color: #6f5bb8;
 }
 
 .exhibit:focus-visible {
@@ -294,24 +301,24 @@ h2 {
   line-height: 1.4;
   color: var(--text);
   text-decoration: none;
-  border: 1px solid #3a5168;
+  border: 1px solid #463a68;
   border-radius: 8px;
   transition: background-color 0.15s, border-color 0.15s;
 }
 
 .button:hover {
   background: var(--stage);
-  border-color: var(--ice);
+  border-color: var(--violet);
 }
 
 .button-main {
   color: var(--ink);
-  background: var(--ice);
-  border-color: var(--ice);
+  background: var(--violet);
+  border-color: var(--violet);
 }
 
 .button-main:hover {
-  background: #c3e1f7;
+  background: #d3c7ff;
 }
 
 /* Featured workflow */
@@ -331,7 +338,7 @@ h2 {
 
 .featured-note {
   margin-bottom: 0.6rem;
-  color: var(--ice);
+  color: var(--violet);
 }
 
 .featured h2 {
@@ -505,20 +512,20 @@ a.shot:hover img {
 
 .project .tools {
   font-size: 0.975rem;
-  color: var(--ice);
+  color: var(--violet);
 }
 
 .text-link {
   display: inline-block;
   margin-top: 0.8rem;
   font-weight: 600;
-  text-decoration-color: var(--ice);
+  text-decoration-color: var(--violet);
   text-decoration-thickness: 2px;
   text-underline-offset: 0.35em;
 }
 
 .text-link:hover {
-  color: var(--ice);
+  color: var(--violet);
 }
 
 .score {
@@ -540,7 +547,7 @@ a.shot:hover img {
 }
 
 .score dt {
-  color: #c5d2dd;
+  color: #cfc8e0;
 }
 
 .score dd {
@@ -556,12 +563,12 @@ a.shot:hover img {
   content: "";
   width: calc(var(--score) * 8.6%);
   height: 1.25rem;
-  background: #6789a5;
+  background: #6d5fa3;
   border-radius: 0 4px 4px 0;
 }
 
 .score .lead::before {
-  background: var(--ice);
+  background: var(--violet);
 }
 
 /* All repositories */
@@ -586,7 +593,7 @@ a.shot:hover img {
 
 .filters button:hover {
   color: var(--text);
-  border-color: #48627b;
+  border-color: #5a4a86;
 }
 
 .filters button[aria-pressed="true"] {
@@ -615,7 +622,7 @@ a.shot:hover img {
 }
 
 .repos a:hover strong {
-  color: var(--ice);
+  color: var(--violet);
   text-decoration: underline;
   text-decoration-thickness: 2px;
   text-underline-offset: 0.3em;
@@ -627,7 +634,7 @@ a.shot:hover img {
 }
 
 .repos span:last-child {
-  color: #c5d2dd;
+  color: #cfc8e0;
 }
 
 /* Footer */
@@ -652,7 +659,7 @@ a.shot:hover img {
   font-weight: 560;
   font-stretch: 112%;
   letter-spacing: -0.015em;
-  text-decoration-color: var(--ice);
+  text-decoration-color: var(--violet);
   text-decoration-thickness: 2px;
   text-underline-offset: 0.3em;
 }
@@ -694,6 +701,10 @@ a.shot:hover img {
     padding-block: 2rem 3.5rem;
   }
 
+  .intro h1 {
+    font-size: clamp(2.4rem, 12.6vw, 5.6rem);
+  }
+
   .featured-head {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -706,7 +717,7 @@ a.shot:hover img {
     position: relative;
     padding: 0 0 1.4rem 1.6rem;
     color: var(--muted);
-    border-left: 6px solid #2f6a99;
+    border-left: 6px solid #553db0;
   }
 
   .steps li:last-child {
@@ -747,7 +758,7 @@ a.shot:hover img {
 }
 
 @media (max-width: 760px) {
-  .topbar li:nth-child(-n + 2) {
+  .topbar li:nth-child(-n + 3) {
     display: none;
   }
 
