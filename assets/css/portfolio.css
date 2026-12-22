@@ -664,7 +664,27 @@ a.shot:hover img {
   text-underline-offset: 0.3em;
 }
 
-.foot p {
+.foot-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  align-items: center;
+}
+
+.foot-line .button {
+  font: inherit;
+  font-size: 0.975rem;
+  font-weight: 600;
+  color: var(--text);
+  cursor: pointer;
+  background: none;
+}
+
+.foot-line .button:hover {
+  background: var(--stage);
+}
+
+.foot-note {
   margin-top: 1rem;
   color: var(--muted);
 }

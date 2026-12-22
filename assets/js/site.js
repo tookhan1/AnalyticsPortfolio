@@ -24,3 +24,27 @@
     count.textContent = shown + (shown === 1 ? " repository" : " repositories") + " shown";
   });
 })();
+
+/* Puts the email address together in the browser, so it is not in the page
+   source for simple address scrapers to collect. */
+(function () {
+  "use strict";
+
+  var address = ["toronto.okhan", "gmail.com"].join(String.fromCharCode(64));
+  var copy = document.getElementById("copy-email");
+
+  document.querySelectorAll("[data-email]").forEach(function (link) {
+    link.href = "mailto:" + address;
+    if (link.hasAttribute("data-email-text")) link.textContent = address;
+  });
+
+  if (!copy || !navigator.clipboard) return;
+  copy.hidden = false;
+  copy.addEventListener("click", function () {
+    navigator.clipboard.writeText(address).then(function () {
+      copy.textContent = "Email copied";
+    }, function () {
+      copy.textContent = "Couldn\u2019t copy. Select the address instead.";
+    });
+  });
+})();
