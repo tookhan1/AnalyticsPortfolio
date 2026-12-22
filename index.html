@@ -4,249 +4,203 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Osama Khan | Business &amp; Data Intelligence Consultant</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet" />
+  <meta name="description" content="Business and data intelligence consultant in Toronto. Pricing, promotion and sales reporting for packaged-goods retail, built with Python, SQL, BI dashboards and checked AI workflows." />
+  <meta name="theme-color" content="#ffd81f" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Osama Khan | Business &amp; Data Intelligence Consultant" />
+  <meta property="og:description" content="Business and data intelligence consultant in Toronto. Pricing, promotion and sales reporting for packaged-goods retail, built with Python, SQL, BI dashboards and checked AI workflows." />
+  <meta property="og:url" content="https://tookhan1.github.io/AnalyticsPortfolio/" />
+  <meta property="og:image" content="https://tookhan1.github.io/AnalyticsPortfolio/images/work/share.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="images/work/icon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="assets/css/portfolio.css" />
+  <script src="assets/js/price.js" defer></script>
 </head>
 <body>
+  <a class="skip" href="#work">Skip to projects</a>
 
-  <!-- Top Navigation -->
-  <nav class="navbar">
-    <div class="container nav-inner">
-      <a href="#" class="brand">Osama<span>.</span>Khan</a>
-      <div class="nav-links">
-        <a href="#featured">Featured Workflow</a>
-        <a href="#projects">Projects</a>
-        <a href="https://github.com/tookhan1" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/osama-k/" target="_blank" rel="noopener">LinkedIn</a>
+  <header class="front">
+    <nav class="masthead" aria-label="Main">
+      <span class="masthead-name">Osama Khan</span>
+      <ul>
+        <li><a href="#work">Projects</a></li>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="https://github.com/tookhan1" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/osama-k/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="offer">
+      <div>
+        <h1>How low should the price go?</h1>
+        <p class="offer-intro">I’m Osama Khan, a business and data intelligence consultant in Toronto. I work on questions like this one for packaged-goods retail, using Python, SQL, BI dashboards and AI workflows that check their own numbers. Drag along the curve to try it.</p>
+        <a class="offer-work" href="#work">See the projects</a>
+      </div>
+      <div class="tag">
+        <p class="price"><sup class="currency">$</sup><span id="dollars">5</span><span hidden>.</span><sup class="cents" id="cents">49</sup></p>
+        <p class="tag-terms" id="terms">15% off, 23,408 sold a week (+52%)</p>
+        <p class="tag-verdict" id="verdict">Makes money, with room to go lower.</p>
       </div>
     </div>
-  </nav>
 
-  <!-- Hero Section -->
-  <header class="hero">
-    <div class="container">
-      <div class="status-pill">
-        <span class="status-dot"></span>
-        Toronto, ON &bull; CPG Retail Analytics &amp; AI Workflows
-      </div>
-      <h1>Turning complex retail data into <span class="hero-highlight">scalable, decision-ready reporting.</span></h1>
-      <p class="hero-sub">
-        Business &amp; Data Intelligence Consultant focused on CPG analytics, automated Python and SQL scripts, BI dashboards, and governed multi-step AI reporting workflows.
-      </p>
-      <div class="hero-actions">
-        <a href="https://github.com/tookhan1/governed-retail-bi-agent" target="_blank" rel="noopener" class="btn btn-primary">
-          Explore Retail BI Workflow Repo &rarr;
-        </a>
-        <a href="https://www.linkedin.com/in/osama-k/" target="_blank" rel="noopener" class="btn btn-secondary">
-          LinkedIn
-        </a>
-        <a href="https://github.com/tookhan1" target="_blank" rel="noopener" class="btn btn-secondary">
-          GitHub Profile
-        </a>
-        <a href="https://public.tableau.com/app/profile/osama.khan2673/vizzes" target="_blank" rel="noopener" class="btn btn-secondary">
-          Tableau Public
-        </a>
-      </div>
+    <div class="curve" hidden>
+      <input type="range" min="0" max="50" step="1" value="15" aria-label="Discount" />
+      <svg aria-hidden="true">
+        <path class="curve-fill" />
+        <line class="curve-zero" x1="0" />
+        <text class="curve-zero-label" text-anchor="middle">Break-even</text>
+        <line class="curve-drop" />
+        <text class="curve-tick" data-at="0">Full price</text>
+        <text class="curve-tick minor" data-at="10" text-anchor="middle">10%</text>
+        <text class="curve-tick minor" data-at="20" text-anchor="middle">20%</text>
+        <text class="curve-tick" data-at="30" text-anchor="middle">30%</text>
+        <text class="curve-tick minor" data-at="40" text-anchor="middle">40%</text>
+        <text class="curve-tick" data-at="50" text-anchor="end">50% off</text>
+        <circle class="curve-handle" r="15" />
+      </svg>
+      <span class="curve-profit" aria-hidden="true"></span>
+    </div>
+    <div class="model-note">
+      <p>Extra weekly profit after a $3,000 promo cost. A simplified model on made-up products, using the starting numbers from <a href="#promo">my promo simulator</a>.</p>
     </div>
   </header>
 
-  <main class="container">
+  <main id="work">
+    <div class="work-title">
+      <h2>Seven projects, and the number that matters in each</h2>
+    </div>
 
-    <!-- Key Highlights -->
-    <section class="metrics-grid" aria-label="Core Capabilities">
-      <div class="metric-card">
-        <div class="metric-value">4-Step</div>
-        <div class="metric-label">Governed Python + DuckDB Workflow</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-value">&lt; 1.0s</div>
-        <div class="metric-label">Sample POS CSVs to QBR .pptx &amp; .xlsx</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-value">100%</div>
-        <div class="metric-label">SQL Join &amp; UPC Dollar Parity Checks</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-value">Full-Stack BI</div>
-        <div class="metric-label">Python &bull; SQL &bull; DuckDB &bull; Tableau &bull; Power BI</div>
-      </div>
-    </section>
-
-    <!-- Featured Workflow Build -->
-    <section id="featured">
-      <div class="section-header">
-        <div>
-          <h2>Featured Workflow Build</h2>
-          <p>Hands-on, scalable prototype exploring governed retail reporting and automated QBR outputs</p>
-        </div>
-      </div>
-
-      <article class="featured-card">
-        <div>
-          <div class="featured-badge">Scalable Personal Prototype &bull; Release v1.0</div>
+    <div class="flyer">
+      <article class="tile tile-audit" id="audit">
+        <div class="tile-copy">
+          <p class="price"><sup class="currency">$</sup>0<span hidden>.</span><sup class="cents">00</sup></p>
+          <p class="finding">lost between the raw sales file and the finished report. $1,762,681.87 went in, and $1,762,681.87 came out.</p>
           <h3>Governed Retail BI &amp; QBR Audit Agent</h3>
-          <p>
-            Built a scalable 4-step Python and DuckDB reporting workflow that anyone can run on new CSV inputs, complete with schema checks, deterministic SQL joins, 12-digit UPC formatting rules, and automated figure checks. Turns sample retail POS and shipment CSVs into QBR slides (.pptx) and Excel tabs (.xlsx) in under 1 second with verified numbers.
-          </p>
-          <div class="tag-row">
-            <span class="tag">Python</span>
-            <span class="tag">DuckDB SQL</span>
-            <span class="tag">Scalable Workflow</span>
-            <span class="tag">python-pptx</span>
-            <span class="tag">openpyxl</span>
-            <span class="tag">Data Checks</span>
-          </div>
-          <a href="https://github.com/tookhan1/governed-retail-bi-agent" target="_blank" rel="noopener" class="btn btn-primary">
-            View Code &amp; Architecture on GitHub &rarr;
-          </a>
+          <p>Drop in three sales files and four AI agents turn them into a quarterly business review: slides, workbook and written brief, in under a second. Every figure in the write-up is checked against the database. If one doesn’t match, the run stops.</p>
+          <p class="made-with">Python, DuckDB SQL, python-pptx, openpyxl. Personal project on synthetic data.</p>
+          <a class="go" href="https://github.com/tookhan1/governed-retail-bi-agent" target="_blank" rel="noopener">Read the code on GitHub</a>
         </div>
+        <ol class="steps">
+          <li><div><strong>Check the files</strong>Missing columns stop the run. Product codes are fixed to 12 digits.</div></li>
+          <li><div><strong>Join and audit</strong>Row counts and dollars must match before and after every join.</div></li>
+          <li><div><strong>Find the story</strong>Promo lift, rising and slipping products. 27 of 27 figures verified in the sample run.</div></li>
+          <li><div><strong>Build the report</strong>A 6-slide PowerPoint deck and a 4-tab Excel workbook.</div></li>
+        </ol>
+      </article>
 
-        <!-- Custom Architecture & Audit Preview Graphic -->
-        <div class="arch-preview">
-          <svg viewBox="0 0 440 270" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="4-Step Governed BI Workflow Diagram">
-            <rect width="440" height="270" rx="10" fill="#0B0F17"/>
-            <text x="18" y="26" fill="#94A3B8" font-family="monospace" font-size="11" font-weight="700">WORKFLOW STEPS &amp; AUDIT CHECKS</text>
-            <rect x="330" y="12" width="92" height="20" rx="10" fill="#064E3B"/>
-            <text x="344" y="25" fill="#34D399" font-family="monospace" font-size="10" font-weight="700">PASS &bull; 0.406s</text>
+      <article class="tile tile-promo" id="promo">
+        <div class="tile-copy">
+          <p class="number">+52%</p>
+          <p class="finding">more units at 15% off. After a $3,000 promo cost, that’s $4,077 in extra profit.</p>
+          <h3>CPG Promo Lift &amp; Margin Simulator</h3>
+          <p>The full version of the price curve above. Set discount depth and trade spend by retailer, compare scenarios, import your own CSV and export a PowerPoint deck.</p>
+          <p class="made-with">React, TypeScript</p>
+          <a class="go" href="https://cpg-promo-lift-margin-simulator.ai.studio" target="_blank" rel="noopener">Open the simulator</a>
+        </div>
+        <div class="tile-shot"><img src="images/work/promo-simulator.webp" width="1239" height="911" loading="lazy" alt="Promo simulator with discount and trade spend sliders, showing 8,010 extra units and a 135.9% promo return" /></div>
+      </article>
 
-            <!-- Step 1 -->
-            <rect x="18" y="48" width="190" height="52" rx="8" fill="#121826" stroke="#1E293B"/>
-            <text x="30" y="69" fill="#38BDF8" font-family="monospace" font-size="10" font-weight="700">01. TRIAGE STEP</text>
-            <text x="30" y="86" fill="#CBD5E1" font-family="sans-serif" font-size="11">Schema &amp; 12-Digit UPC Check</text>
+      <article class="tile tile-pulse" id="pulse">
+        <div class="tile-copy">
+          <p class="number">8 of 39</p>
+          <p class="finding">retail news stories were about supply chain in the week to December 20. Private label had none.</p>
+          <h3>CPG Market Pulse Pipeline</h3>
+          <p>Reads four trade news feeds every day, removes repeats, tags each story by theme and retailer, and stacks the week on a shelf you can filter.</p>
+          <p class="made-with">Python, SQLite, RSS, GitHub Actions</p>
+          <a class="go" href="https://tookhan1.github.io/CPG-Market-Pulse-Agent/" target="_blank" rel="noopener">Open today’s dashboard</a>
+        </div>
+        <div class="tile-shot"><img src="images/work/market-pulse.webp" width="1860" height="1035" loading="lazy" alt="Market Pulse dashboard showing news stories stacked as blocks on a shelf, one stack per theme" /></div>
+      </article>
 
-            <!-- Step 2 -->
-            <rect x="232" y="48" width="190" height="52" rx="8" fill="#121826" stroke="#1E293B"/>
-            <text x="244" y="69" fill="#34D399" font-family="monospace" font-size="10" font-weight="700">02. AUDIT STEP</text>
-            <text x="244" y="86" fill="#CBD5E1" font-family="sans-serif" font-size="11">DuckDB Join &amp; Row-Count Guard</text>
-
-            <!-- Step 3 -->
-            <rect x="18" y="116" width="190" height="52" rx="8" fill="#121826" stroke="#1E293B"/>
-            <text x="30" y="137" fill="#A78BFA" font-family="monospace" font-size="10" font-weight="700">03. ANALYSIS STEP</text>
-            <text x="30" y="154" fill="#CBD5E1" font-family="sans-serif" font-size="11">Promo Lift &amp; TDP Drivers</text>
-
-            <!-- Step 4 -->
-            <rect x="232" y="116" width="190" height="52" rx="8" fill="#121826" stroke="#1E293B"/>
-            <text x="244" y="137" fill="#FBBF24" font-family="monospace" font-size="10" font-weight="700">04. OUTPUT STEP</text>
-            <text x="244" y="154" fill="#CBD5E1" font-family="sans-serif" font-size="11">QBR .pptx + 4-Tab .xlsx</text>
-
-            <!-- Audit Footer Box -->
-            <rect x="18" y="186" width="404" height="66" rx="8" fill="#0F172A" stroke="#34D399" stroke-opacity="0.35"/>
-            <text x="32" y="208" fill="#34D399" font-family="monospace" font-size="11" font-weight="700">&#10003; DOLLAR PARITY: $1,762,681.87 &rarr; $1,762,681.87 ($0.00 delta)</text>
-            <text x="32" y="227" fill="#94A3B8" font-family="monospace" font-size="10.5">&#10003; CLAIM VERIFICATION: 27/27 narrative figures verified</text>
-            <text x="32" y="243" fill="#94A3B8" font-family="monospace" font-size="10.5">&#10003; PYTEST SUITE: 7/7 deterministic checks passing</text>
-          </svg>
+      <article class="tile tile-rpcc" id="rpcc">
+        <div class="tile-copy">
+          <p class="number">9 of 10</p>
+          <p class="finding">for the Regent Park Catering Collective’s new online ordering. The old site scored 4.</p>
+          <h3>Social Enterprise Analysis</h3>
+          <p>Our team compared 19 Toronto food and beverage social enterprises, then presented a growth plan to the Collective’s leadership.</p>
+          <p class="made-with">Research design, content analysis, benchmarking</p>
+          <a class="go" href="https://github.com/tookhan1/Social-Enterprise-Analysis-Presentation" target="_blank" rel="noopener">Read the report</a>
+        </div>
+        <div class="plates">
+          <dl>
+            <div><dt>New site</dt><dd><svg viewBox="0 0 400 38" role="img" aria-label="9 of 10 plates filled"><circle cx="20" cy="19" r="17" fill="#fff"/><circle cx="20" cy="19" r="10.5" fill="none" stroke="#cf2f10" stroke-width="2"/><circle cx="60" cy="19" r="17" fill="#fff"/><circle cx="60" cy="19" r="10.5" fill="none" stroke="#cf2f10" stroke-width="2"/><circle cx="100" cy="19" r="17" fill="#fff"/><circle cx="100" cy="19" r="10.5" fill="none" stroke="#cf2f10" stroke-width="2"/><circle cx="140" cy="19" r="17" fill="#fff"/><circle cx="140" cy="19" r="10.5" fill="none" stroke="#cf2f10" stroke-width="2"/><circle cx="180" cy="19" r="17" fill="#fff"/><circle cx="180" cy="19" r="10.5" fill="none" stroke="#cf2f10" stroke-width="2"/><circle cx="220" cy="19" r="17" fill="#fff"/><circle cx="220" cy="19" r="10.5" fill="none" stroke="#cf2f10" stroke-width="2"/><circle cx="260" cy="19" r="17" fill="#fff"/><circle cx="260" cy="19" r="10.5" fill="none" stroke="#cf2f10" stroke-width="2"/><circle cx="300" cy="19" r="17" fill="#fff"/><circle cx="300" cy="19" r="10.5" fill="none" stroke="#cf2f10" stroke-width="2"/><circle cx="340" cy="19" r="17" fill="#fff"/><circle cx="340" cy="19" r="10.5" fill="none" stroke="#cf2f10" stroke-width="2"/><circle cx="380" cy="19" r="16" fill="none" stroke="#fff" stroke-width="2"/></svg><span>9</span></dd></div>
+            <div><dt>Sector average</dt><dd><svg viewBox="0 0 400 38" role="img" aria-label="4.71 of 10 plates filled"><circle cx="20" cy="19" r="17" fill="#fff"/><circle cx="20" cy="19" r="10.5" fill="none" stroke="#cf2f10" stroke-width="2"/><circle cx="60" cy="19" r="17" fill="#fff"/><circle cx="60" cy="19" r="10.5" fill="none" stroke="#cf2f10" stroke-width="2"/><circle cx="100" cy="19" r="17" fill="#fff"/><circle cx="100" cy="19" r="10.5" fill="none" stroke="#cf2f10" stroke-width="2"/><circle cx="140" cy="19" r="17" fill="#fff"/><circle cx="140" cy="19" r="10.5" fill="none" stroke="#cf2f10" stroke-width="2"/><clipPath id="part"><rect x="163" y="0" width="24.1" height="38"/></clipPath><circle cx="180" cy="19" r="17" fill="#fff" clip-path="url(#part)"/><circle cx="180" cy="19" r="16" fill="none" stroke="#fff" stroke-width="2"/><circle cx="220" cy="19" r="16" fill="none" stroke="#fff" stroke-width="2"/><circle cx="260" cy="19" r="16" fill="none" stroke="#fff" stroke-width="2"/><circle cx="300" cy="19" r="16" fill="none" stroke="#fff" stroke-width="2"/><circle cx="340" cy="19" r="16" fill="none" stroke="#fff" stroke-width="2"/><circle cx="380" cy="19" r="16" fill="none" stroke="#fff" stroke-width="2"/></svg><span>4.71</span></dd></div>
+            <div><dt>Old site</dt><dd><svg viewBox="0 0 400 38" role="img" aria-label="4 of 10 plates filled"><circle cx="20" cy="19" r="17" fill="#fff"/><circle cx="20" cy="19" r="10.5" fill="none" stroke="#cf2f10" stroke-width="2"/><circle cx="60" cy="19" r="17" fill="#fff"/><circle cx="60" cy="19" r="10.5" fill="none" stroke="#cf2f10" stroke-width="2"/><circle cx="100" cy="19" r="17" fill="#fff"/><circle cx="100" cy="19" r="10.5" fill="none" stroke="#cf2f10" stroke-width="2"/><circle cx="140" cy="19" r="17" fill="#fff"/><circle cx="140" cy="19" r="10.5" fill="none" stroke="#cf2f10" stroke-width="2"/><circle cx="180" cy="19" r="16" fill="none" stroke="#fff" stroke-width="2"/><circle cx="220" cy="19" r="16" fill="none" stroke="#fff" stroke-width="2"/><circle cx="260" cy="19" r="16" fill="none" stroke="#fff" stroke-width="2"/><circle cx="300" cy="19" r="16" fill="none" stroke="#fff" stroke-width="2"/><circle cx="340" cy="19" r="16" fill="none" stroke="#fff" stroke-width="2"/><circle cx="380" cy="19" r="16" fill="none" stroke="#fff" stroke-width="2"/></svg><span>4</span></dd></div>
+          </dl>
         </div>
       </article>
-    </section>
 
-    <!-- Supporting Analytics Projects -->
-    <section id="projects">
-      <div class="section-header">
-        <div>
-          <h2>Analytics &amp; BI Portfolio</h2>
-          <p>Selected work across CPG Analytics, Python, SQL, Strategy, Tableau, Power BI, and Excel</p>
+      <article class="tile tile-qsr" id="qsr">
+        <div class="tile-copy">
+          <p class="number">48.3%</p>
+          <p class="finding">of sales came from burgers, even though drinks and fries sold more units.</p>
+          <h3>Excel QSR Operations Analysis</h3>
+          <p>$812,135 in quick-service restaurant orders, broken down by product, channel and payment type, with a lookup that compares store managers.</p>
+          <p class="made-with">Excel: pivot tables, XLOOKUP, SUMIFS</p>
+          <a class="go" href="https://github.com/tookhan1/Excel-QSR-Data-Analysis" target="_blank" rel="noopener">Get the workbook</a>
         </div>
-      </div>
+        <dl class="bars" aria-label="Share of revenue by product">
+          <dt>Burgers</dt><dd class="lead" style="--share: 48.3">48.3%</dd>
+          <dt>Fries</dt><dd style="--share: 15.5">15.5%</dd>
+          <dt>Beverages</dt><dd style="--share: 15.5">15.5%</dd>
+          <dt>Chicken sandwiches</dt><dd style="--share: 14.2">14.2%</dd>
+          <dt>Sides and other</dt><dd style="--share: 6.6">6.6%</dd>
+        </dl>
+      </article>
 
-      <div class="bento-grid">
+      <article class="tile tile-tableau" id="tableau">
+        <div class="tile-copy">
+          <p class="number">−$18K</p>
+          <p class="finding">is roughly what furniture tables lost, while copiers made the most of any product line.</p>
+          <h3>Tableau Executive Dashboards</h3>
+          <p>Profit by region, category and product, with filters to drill from the whole country down to one item.</p>
+          <p class="made-with">Tableau</p>
+          <a class="go" href="https://public.tableau.com/app/profile/osama.khan2673/vizzes" target="_blank" rel="noopener">Open on Tableau Public</a>
+        </div>
+        <div class="tile-shot"><img src="images/work/tableau-profit.webp" width="1360" height="749" loading="lazy" alt="Tableau profit dashboard with bars by product line and a map of profit by US state" /></div>
+      </article>
 
-        <article class="project-card">
-          <img src="images/cpg-promo-lift-simulator.png" alt="CPG Promo Lift and Margin Simulator Dashboard" class="card-thumb" />
-          <div class="card-body">
-            <div class="tag-row">
-              <span class="tag">Trade Promo</span>
-              <span class="tag">React &amp; TypeScript</span>
-            </div>
-            <h3>CPG Promo Lift &amp; Margin Simulator</h3>
-            <p>Interactive trade promotion simulator modeling discount depth, trade spend ROI, SKU price elasticity, and multi-SKU profit optimization with CSV import and PowerPoint deck export.</p>
-            <a href="https://cpg-promo-lift-margin-simulator.ai.studio" target="_blank" rel="noopener" class="card-link">Open Live Simulator &rarr;</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <img src="images/cpg-market-pulse.png" alt="CPG Market Pulse Pipeline Dashboard" class="card-thumb" />
-          <div class="card-body">
-            <div class="tag-row">
-              <span class="tag">Python</span>
-              <span class="tag">SQLite &amp; RSS</span>
-            </div>
-            <h3>CPG Market Pulse Pipeline</h3>
-            <p>Automated retail signal pipeline ingesting 4 public industry RSS feeds into SQLite with deduplication, retailer and theme tagging, citation verification, and a daily GitHub Actions dashboard.</p>
-            <a href="https://tookhan1.github.io/CPG-Market-Pulse-Agent/" target="_blank" rel="noopener" class="card-link">View Live Dashboard &rarr;</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <img src="images/rpcc.jpeg" alt="Regent Park Catering Collective" class="card-thumb" />
-          <div class="card-body">
-            <div class="tag-row">
-              <span class="tag">Strategy</span>
-              <span class="tag">F&amp;B Analytics</span>
-            </div>
-            <h3>Social Enterprise Analysis</h3>
-            <p>Consulting research benchmarking food and beverage social enterprises to deliver operational growth recommendations to the Regent Park Catering Collective.</p>
-            <a href="https://github.com/tookhan1/Social-Enterprise-Analysis-Presentation" target="_blank" rel="noopener" class="card-link">View Project &rarr;</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <img src="images/Tableau Profit Dashboard.png" alt="Tableau Profit Dashboard" class="card-thumb" />
-          <div class="card-body">
-            <div class="tag-row">
-              <span class="tag">Tableau</span>
-              <span class="tag">KPI Storytelling</span>
-            </div>
-            <h3>Tableau Executive Dashboards</h3>
-            <p>Interactive business intelligence dashboards tracking regional profitability, category performance, and dynamic drill-down KPIs.</p>
-            <a href="https://public.tableau.com/app/profile/osama.khan2673/vizzes" target="_blank" rel="noopener" class="card-link">Open Interactive Vizzes &rarr;</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <img src="images/Power BI -  Data Professional Survey Breakdown PNG.png" alt="Power BI Dashboard" class="card-thumb" />
-          <div class="card-body">
-            <div class="tag-row">
-              <span class="tag">Power BI</span>
-              <span class="tag">DAX</span>
-            </div>
-            <h3>Power BI Survey Breakdown</h3>
-            <p>Interactive Power BI report modeling compensation benchmarks, role satisfaction, and tooling adoption across global data teams.</p>
-            <a href="https://github.com/tookhan1/Power-BI-Dashboard" target="_blank" rel="noopener" class="card-link">View Project &rarr;</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <img src="images/qsr image.jpg" alt="Excel QSR Analysis" class="card-thumb" />
-          <div class="card-body">
-            <div class="tag-row">
-              <span class="tag">Excel</span>
-              <span class="tag">Pivot Modeling</span>
-            </div>
-            <h3>Excel QSR Operations Analysis</h3>
-            <p>Quick-service restaurant sales, channel mix, and manager performance diagnostics built with dynamic pivot tables, multi-criteria lookups, and executive charts.</p>
-            <a href="https://github.com/tookhan1/Excel-QSR-Data-Analysis" target="_blank" rel="noopener" class="card-link">View Project &rarr;</a>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
+      <article class="tile tile-survey" id="survey">
+        <div class="tile-copy">
+          <p class="number">4.27</p>
+          <p class="finding">out of 10 is how happy 630 data professionals are with their pay. Work-life balance got 5.74.</p>
+          <h3>Power BI Survey Breakdown</h3>
+          <p>Salary by job title, favourite programming languages, and how hard it was to break into the field.</p>
+          <p class="made-with">Power BI, DAX</p>
+          <a class="go" href="https://github.com/tookhan1/Power-BI-Dashboard" target="_blank" rel="noopener">Get the report</a>
+        </div>
+        <div class="tile-shot"><img src="images/work/power-bi-survey.webp" width="1277" height="717" loading="lazy" alt="Power BI report on the data professional survey, with salary by job title and satisfaction gauges" /></div>
+      </article>
+    </div>
   </main>
 
-  <!-- Footer -->
-  <footer>
-    <div class="container footer-inner">
-      <div>&copy; 2026 Osama Khan &bull; Toronto, Ontario</div>
-      <div class="footer-links">
-        <a href="https://github.com/tookhan1" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/osama-k/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://public.tableau.com/app/profile/osama.khan2673/vizzes" target="_blank" rel="noopener">Tableau</a>
-        <a href="mailto:toronto.okhan@gmail.com">toronto.okhan@gmail.com</a>
-      </div>
+  <section class="tools" id="tools">
+    <h2>Find a project by tool</h2>
+    <dl>
+      <dt>Python</dt><dd><a href="#audit">QBR Audit Agent</a><a href="#pulse">Market Pulse</a></dd>
+      <dt>SQL</dt><dd><a href="#audit">QBR Audit Agent (DuckDB)</a><a href="#pulse">Market Pulse (SQLite)</a></dd>
+      <dt>AI agents</dt><dd><a href="#audit">QBR Audit Agent</a></dd>
+      <dt>Tableau</dt><dd><a href="#tableau">Executive Dashboards</a></dd>
+      <dt>Power BI and DAX</dt><dd><a href="#survey">Survey Breakdown</a></dd>
+      <dt>Excel</dt><dd><a href="#qsr">QSR Operations Analysis</a></dd>
+      <dt>React and TypeScript</dt><dd><a href="#promo">Promo Simulator</a></dd>
+      <dt>Strategy research</dt><dd><a href="#rpcc">Social Enterprise Analysis</a></dd>
+    </dl>
+  </section>
+
+  <footer class="contact" id="contact">
+    <h2>Got sales numbers that need explaining?</h2>
+    <a class="contact-mail" href="mailto:toronto.okhan@gmail.com">toronto.okhan@gmail.com</a>
+    <div class="contact-foot">
+      <p>© 2026 Osama Khan, Toronto, Ontario</p>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/osama-k/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/tookhan1" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://public.tableau.com/app/profile/osama.khan2673/vizzes" target="_blank" rel="noopener">Tableau Public</a></li>
+      </ul>
     </div>
   </footer>
-
 </body>
 </html>
