@@ -459,6 +459,11 @@ h2 {
   color: var(--muted);
 }
 
+.section-head .scope {
+  margin-top: 0.35rem;
+  font-size: 1rem;
+}
+
 .projects {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
@@ -684,9 +689,13 @@ a.shot:hover img {
   background: var(--stage);
 }
 
-.foot-note {
+.foot-line ~ p {
   margin-top: 1rem;
   color: var(--muted);
+}
+
+.foot-line ~ p + p {
+  margin-top: 0.25rem;
 }
 
 .foot ul {
