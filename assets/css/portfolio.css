@@ -15,14 +15,15 @@
 
 :root {
   color-scheme: dark;
-  --ink: #0a0713;
-  --panel: #120d1f;
-  --stage: #1d1631;
-  --line: #2b2244;
-  --text: #f4f1fb;
-  --muted: #aea5c5;
-  --violet: #bba8ff;
-  --pass: #83d6b0;
+  --ink: #0b0f17;
+  --panel: #121826;
+  --stage: #1a2438;
+  --line: #243047;
+  --text: #f8fafc;
+  --muted: #9aa9be;
+  --accent: #34d399;
+  --sky: #38bdf8;
+  --pass: #34d399;
 
   --gutter: clamp(1.25rem, 5vw, 5rem);
   --wide: 82rem;
@@ -50,9 +51,9 @@ body {
   line-height: 1.6;
   color: var(--text);
   background:
-    radial-gradient(60rem 40rem at 62% -4rem, rgb(98 62 205 / 24%), transparent 70%),
-    radial-gradient(46rem 38rem at 100% 62rem, rgb(128 52 176 / 16%), transparent 70%),
-    radial-gradient(50rem 44rem at -8% 120rem, rgb(98 62 205 / 16%), transparent 70%),
+    radial-gradient(60rem 40rem at 62% -4rem, rgb(45 78 130 / 34%), transparent 70%),
+    radial-gradient(46rem 38rem at 100% 62rem, rgb(24 110 120 / 17%), transparent 70%),
+    radial-gradient(50rem 44rem at -8% 120rem, rgb(45 78 130 / 24%), transparent 70%),
     var(--ink);
   -webkit-font-smoothing: antialiased;
 }
@@ -78,7 +79,7 @@ a {
 }
 
 :focus-visible {
-  outline: 2px solid var(--violet);
+  outline: 2px solid var(--accent);
   outline-offset: 4px;
   border-radius: 4px;
 }
@@ -171,6 +172,10 @@ h2 {
   color: var(--text);
 }
 
+.brand span {
+  color: var(--accent);
+}
+
 .topbar .brand {
   font-family: "Syne", "Mona Sans", sans-serif;
   font-size: 1.2rem;
@@ -189,18 +194,45 @@ h2 {
   padding-block: 2.5rem 4.5rem;
 }
 
-.chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
+.status {
+  display: inline-flex;
+  gap: 0.6rem;
+  align-items: center;
+  padding: 0.35rem 0.95rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--accent);
+  background: rgb(52 211 153 / 10%);
+  border: 1px solid rgb(52 211 153 / 28%);
+  border-radius: 99px;
 }
 
-.chips li {
-  padding: 0.25rem 0.8rem;
-  font-size: 0.95rem;
-  color: #cfc8e0;
-  border: 1px solid #392e59;
-  border-radius: 99px;
+.status::before {
+  content: "";
+  flex: none;
+  width: 0.45rem;
+  height: 0.45rem;
+  background: currentColor;
+  border-radius: 50%;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.tags li {
+  padding: 0.2rem 0.7rem;
+  font-size: 0.925rem;
+  color: #cbd5e1;
+  background: rgb(148 163 184 / 9%);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.intro .tags {
+  margin-top: 1.75rem;
 }
 
 .intro h1 {
@@ -217,10 +249,15 @@ h2 {
   font-size: clamp(1.3rem, 1.9vw, 1.65rem);
   font-weight: 500;
   line-height: 1.35;
-  color: var(--violet);
 }
 
-.intro-text > p {
+.lead-line span {
+  color: transparent;
+  background: linear-gradient(90deg, var(--accent), var(--sky));
+  background-clip: text;
+}
+
+.intro-text > p:not([class]) {
   max-width: 34rem;
   margin-top: 1rem;
   color: var(--muted);
@@ -230,14 +267,14 @@ h2 {
   display: block;
   overflow: hidden;
   text-decoration: none;
-  background: #07050e;
+  background: #080c14;
   border: 1px solid var(--line);
   border-radius: 24px;
   transition: border-color 0.2s;
 }
 
 .exhibit:hover {
-  border-color: #6f5bb8;
+  border-color: #2b8f70;
 }
 
 .exhibit:focus-visible {
@@ -301,31 +338,31 @@ h2 {
   line-height: 1.4;
   color: var(--text);
   text-decoration: none;
-  border: 1px solid #463a68;
+  border: 1px solid #34435c;
   border-radius: 8px;
   transition: background-color 0.15s, border-color 0.15s;
 }
 
 .button:hover {
   background: var(--stage);
-  border-color: var(--violet);
+  border-color: var(--accent);
 }
 
 .button-main {
   color: var(--ink);
-  background: var(--violet);
-  border-color: var(--violet);
+  background: var(--accent);
+  border-color: var(--accent);
 }
 
 .button-main:hover {
-  background: #d3c7ff;
+  background: #6ee7b7;
 }
 
 /* Featured workflow */
 
 .featured {
   background: var(--panel);
-  border: 1px solid var(--line);
+  border: 1px solid rgb(52 211 153 / 38%);
   border-radius: 18px;
 }
 
@@ -338,7 +375,7 @@ h2 {
 
 .featured-note {
   margin-bottom: 0.6rem;
-  color: var(--violet);
+  color: var(--accent);
 }
 
 .featured h2 {
@@ -515,22 +552,21 @@ a.shot:hover img {
   color: var(--muted);
 }
 
-.project .tools {
-  font-size: 0.975rem;
-  color: var(--violet);
+.project .tags {
+  margin-top: 0.9rem;
 }
 
 .text-link {
   display: inline-block;
   margin-top: 0.8rem;
   font-weight: 600;
-  text-decoration-color: var(--violet);
+  text-decoration-color: var(--accent);
   text-decoration-thickness: 2px;
   text-underline-offset: 0.35em;
 }
 
 .text-link:hover {
-  color: var(--violet);
+  color: var(--accent);
 }
 
 .score {
@@ -552,7 +588,7 @@ a.shot:hover img {
 }
 
 .score dt {
-  color: #cfc8e0;
+  color: #cbd5e1;
 }
 
 .score dd {
@@ -568,12 +604,12 @@ a.shot:hover img {
   content: "";
   width: calc(var(--score) * 8.6%);
   height: 1.25rem;
-  background: #6d5fa3;
+  background: #5b789c;
   border-radius: 0 4px 4px 0;
 }
 
 .score .lead::before {
-  background: var(--violet);
+  background: var(--accent);
 }
 
 /* All repositories */
@@ -598,7 +634,7 @@ a.shot:hover img {
 
 .filters button:hover {
   color: var(--text);
-  border-color: #5a4a86;
+  border-color: #475a78;
 }
 
 .filters button[aria-pressed="true"] {
@@ -627,7 +663,7 @@ a.shot:hover img {
 }
 
 .repos a:hover strong {
-  color: var(--violet);
+  color: var(--accent);
   text-decoration: underline;
   text-decoration-thickness: 2px;
   text-underline-offset: 0.3em;
@@ -639,7 +675,7 @@ a.shot:hover img {
 }
 
 .repos span:last-child {
-  color: #cfc8e0;
+  color: #cbd5e1;
 }
 
 /* Footer */
@@ -664,7 +700,7 @@ a.shot:hover img {
   font-weight: 560;
   font-stretch: 112%;
   letter-spacing: -0.015em;
-  text-decoration-color: var(--violet);
+  text-decoration-color: var(--accent);
   text-decoration-thickness: 2px;
   text-underline-offset: 0.3em;
 }
@@ -746,7 +782,7 @@ a.shot:hover img {
     position: relative;
     padding: 0 0 1.4rem 1.6rem;
     color: var(--muted);
-    border-left: 6px solid #553db0;
+    border-left: 6px solid #1d6586;
   }
 
   .steps li:last-child {
@@ -820,6 +856,18 @@ a.shot:hover img {
 
   .slides li:first-child {
     grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 480px) {
+  .status-more {
+    display: none;
+  }
+}
+
+@media (max-width: 350px) {
+  .topbar .brand {
+    font-size: 1.05rem;
   }
 }
 
