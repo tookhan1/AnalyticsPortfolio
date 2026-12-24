@@ -509,6 +509,7 @@ h2 {
 }
 
 .project {
+  position: relative;
   grid-column: span 5;
 }
 
@@ -534,7 +535,7 @@ h2 {
   transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
-a.shot:hover img {
+.project:hover .shot img {
   transform: translate(-6px, -6px);
 }
 
@@ -565,7 +566,14 @@ a.shot:hover img {
   text-underline-offset: 0.35em;
 }
 
-.text-link:hover {
+/* Stretches the link over the card, so a click anywhere opens the project */
+.text-link::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+
+.project:hover .text-link {
   color: var(--accent);
 }
 
@@ -573,6 +581,8 @@ a.shot:hover img {
   display: flex;
   flex-direction: column;
   justify-content: center;
+  height: auto;
+  min-height: clamp(16rem, 29vw, 25.5rem);
   padding: clamp(1.5rem, 3vw, 2.75rem);
 }
 
@@ -582,13 +592,15 @@ a.shot:hover img {
 }
 
 .score dl {
-  display: grid;
-  gap: 1.1rem;
-  margin-top: 1.5rem;
+  margin-top: 1.25rem;
 }
 
 .score dt {
   color: #cbd5e1;
+}
+
+.score dd + dt {
+  margin-top: 1.1rem;
 }
 
 .score dd {
@@ -838,6 +850,7 @@ a.shot:hover img {
 
   .score {
     height: auto;
+    min-height: 0;
   }
 
   .checks {

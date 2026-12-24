@@ -62,7 +62,7 @@
             <h2>Retail QBR Builder</h2>
           </div>
           <div class="featured-text">
-            <p>Built a scalable 4-step Python and DuckDB reporting workflow that anyone can run on new CSV inputs, complete with schema checks, deterministic SQL joins, 12-digit UPC formatting rules, and automated figure checks. Turns sample retail POS and shipment CSVs into QBR slides (.pptx) and Excel tabs (.xlsx) in under 1 second with verified numbers.</p>
+            <p>Turns three retail CSVs (sales, products and shipments) into a checked business review you can read in your browser or download as QBR slides (.pptx) and an Excel workbook (.xlsx). Built in Python and DuckDB as four fixed steps, with schema checks, audited SQL joins, 12-digit UPC rules, and a check on every figure in the written summary. Try it on sample data or use your own files, which never leave your browser.</p>
             <div class="actions">
               <a class="button button-main" href="https://tookhan1.github.io/Retail-QBR-Builder/" target="_blank" rel="noopener">Open Live Site</a>
               <a class="button" href="https://github.com/tookhan1/Retail-QBR-Builder" target="_blank" rel="noopener">View Code &amp; Architecture on GitHub</a>
@@ -106,30 +106,30 @@
       </div>
       <div class="projects">
       <article class="project">
-        <a class="shot" href="https://cpg-promo-lift-margin-simulator.ai.studio" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/work/promo-simulator.webp" width="1239" height="911" loading="lazy" alt="CPG Promo Lift and Margin Simulator Dashboard" /></a>
+        <div class="shot"><img src="images/work/promo-simulator.webp" width="1600" height="1220" loading="lazy" alt="CPG Promo Lift and Margin Simulator Dashboard" /></div>
         <h3>CPG Promo Lift &amp; Margin Simulator</h3>
-        <p>Interactive trade promotion simulator modeling discount depth, trade spend ROI, SKU price elasticity, and multi-SKU profit optimization with CSV import and PowerPoint deck export.</p>
+        <p>Trade promotion simulator for CPG and retail analysts. Set a discount and trade spend to see lift, margin, ROI and profit by SKU and retailer, find the best discount, and export an Excel report or PowerPoint deck. Works with your own CSV.</p>
         <ul class="tags"><li>Trade Promo</li><li>React &amp; TypeScript</li></ul>
         <a class="text-link" href="https://cpg-promo-lift-margin-simulator.ai.studio" target="_blank" rel="noopener">Open Live Simulator<span class="reader-only">: CPG Promo Lift &amp; Margin Simulator</span></a>
       </article>
       <article class="project project-large">
-        <a class="shot" href="https://tookhan1.github.io/CPG-Market-Pulse-Agent/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/work/market-pulse.webp" width="1368" height="700" loading="lazy" alt="CPG Market Pulse Pipeline Dashboard" /></a>
-        <h3>CPG Market Pulse Pipeline</h3>
-        <p>Automated retail signal pipeline ingesting 4 public industry RSS feeds into SQLite with deduplication, retailer and theme tagging, citation verification, and a daily GitHub Actions dashboard.</p>
+        <div class="shot"><img src="images/work/market-pulse.webp" width="1600" height="825" loading="lazy" alt="CPG Market Pulse dashboard, a store shelf of this week's stories by theme" /></div>
+        <h3>CPG Market Pulse</h3>
+        <p>Daily retail news dashboard that reads 4 public industry RSS feeds into SQLite, removes duplicate stories, tags retailers and themes, and checks every link in its top-three brief. GitHub Actions rebuilds it each day.</p>
         <ul class="tags"><li>Python</li><li>SQLite &amp; RSS</li></ul>
-        <a class="text-link" href="https://tookhan1.github.io/CPG-Market-Pulse-Agent/" target="_blank" rel="noopener">View Live Dashboard<span class="reader-only">: CPG Market Pulse Pipeline</span></a>
+        <a class="text-link" href="https://tookhan1.github.io/CPG-Market-Pulse-Agent/" target="_blank" rel="noopener">View Live Dashboard<span class="reader-only">: CPG Market Pulse</span></a>
       </article>
       <article class="project project-large">
-        <a class="shot" href="https://github.com/tookhan1/powerbi-retail-analytics" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/work/power-bi-retail.webp" width="1600" height="900" loading="lazy" alt="Power BI executive overview with net revenue, margin and channel mix" /></a>
+        <div class="shot"><img src="images/work/power-bi-retail.webp" width="1600" height="900" loading="lazy" alt="Power BI executive overview with net revenue, margin and channel mix" /></div>
         <h3>Power BI Retail Profitability Report</h3>
         <p>Four-page Power BI report on a star schema kept as plain-text source (PBIP, TMDL, PBIR), with DAX time intelligence, promo lift, and SKU drill-through. Every total reconciles to the source data at a $0.00 delta.</p>
         <ul class="tags"><li>Power BI</li><li>DAX &amp; TMDL</li></ul>
         <a class="text-link" href="https://github.com/tookhan1/powerbi-retail-analytics" target="_blank" rel="noopener">View Project<span class="reader-only">: Power BI Retail Profitability Report</span></a>
       </article>
       <article class="project">
-        <a class="shot" href="https://github.com/tookhan1/Excel-QSR-Data-Analysis-v2" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/work/excel-qsr.webp" width="1600" height="1152" loading="lazy" alt="Excel QSR executive summary dashboard" /></a>
+        <div class="shot"><img src="images/work/excel-qsr.webp" width="1600" height="1152" loading="lazy" alt="Excel QSR executive summary dashboard" /></div>
         <h3>Excel QSR Operations Analysis</h3>
-        <p>Quick-service restaurant sales, channel mix, and manager performance diagnostics built with dynamic pivot tables, multi-criteria lookups, and executive charts.</p>
+        <p>Quick-service restaurant sales, channel mix, and manager performance across 257 transactions, built with Power Query, reusable LAMBDA KPIs, and slicer-linked pivot charts. Totals reconcile to the source data at a $0.00 delta.</p>
         <ul class="tags"><li>Excel</li><li>Pivot Modeling</li></ul>
         <a class="text-link" href="https://github.com/tookhan1/Excel-QSR-Data-Analysis-v2" target="_blank" rel="noopener">View Project<span class="reader-only">: Excel QSR Operations Analysis</span></a>
       </article>
@@ -148,12 +148,19 @@
         <a class="text-link" href="https://github.com/tookhan1/Social-Enterprise-Analysis-Presentation" target="_blank" rel="noopener">View Project<span class="reader-only">: Social Enterprise Analysis</span></a>
       </article>
       <article class="project project-large">
-        <a class="shot" href="https://public.tableau.com/app/profile/osama.khan2673/vizzes" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/work/tableau-profit.webp" width="1360" height="749" loading="lazy" alt="Tableau Profit Dashboard" /></a>
+        <div class="shot"><img src="images/work/tableau-profit.webp" width="1360" height="749" loading="lazy" alt="Tableau Profit Dashboard" /></div>
         <h3>Tableau Executive Dashboards</h3>
         <p>Interactive business intelligence dashboards tracking regional profitability, category performance, and dynamic drill-down KPIs.</p>
         <ul class="tags"><li>Tableau</li><li>KPI Storytelling</li></ul>
         <a class="text-link" href="https://public.tableau.com/app/profile/osama.khan2673/vizzes" target="_blank" rel="noopener">Open Interactive Vizzes<span class="reader-only">: Tableau Executive Dashboards</span></a>
       </article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="next">
+      <div class="section-head">
+        <h2>What&rsquo;s Next</h2>
+        <p>Today these projects follow fixed steps, so the same files always give the same numbers. My next goal is to make them more agentic where it helps, starting with Retail QBR Builder: an AI model would decide which products and retailers to look into, while the existing checks still verify every figure it writes.</p>
       </div>
     </section>
 
@@ -164,12 +171,12 @@
       <div class="filters" role="group" aria-label="Filter repositories by tool" hidden><button type="button" data-tool="all" aria-pressed="true">All</button><button type="button" data-tool="Python" aria-pressed="false">Python</button><button type="button" data-tool="SQL" aria-pressed="false">SQL</button><button type="button" data-tool="Power BI" aria-pressed="false">Power BI</button><button type="button" data-tool="Tableau" aria-pressed="false">Tableau</button><button type="button" data-tool="Excel" aria-pressed="false">Excel</button><button type="button" data-tool="TypeScript" aria-pressed="false">TypeScript</button><button type="button" data-tool="R" aria-pressed="false">R</button><button type="button" data-tool="Research" aria-pressed="false">Research</button></div>
       <p class="reader-only" id="repo-count" role="status"></p>
       <ul class="repos">
-        <li data-tools="Python,SQL"><a href="https://github.com/tookhan1/Retail-QBR-Builder" target="_blank" rel="noopener"><strong>Retail QBR Builder</strong><span>Governed Python &amp; DuckDB agentic CPG retail BI pipeline with self-healing SQL join guardrails and QBR claim verification.</span><span>Python, SQL</span></a></li>
-        <li data-tools="TypeScript"><a href="https://github.com/tookhan1/Promo-Lift-Simulator" target="_blank" rel="noopener"><strong>Promo Lift Simulator</strong><span>Interactive CPG trade promotion simulator modeling discount lift, gross margin %, ROI, and price elasticity.</span><span>TypeScript</span></a></li>
-        <li data-tools="Python,SQL"><a href="https://github.com/tookhan1/CPG-Market-Pulse-Agent" target="_blank" rel="noopener"><strong>CPG Market Pulse Agent</strong><span>Automated CPG &amp; retail market signal pipeline that deduplicates and tags commercial themes and verifies citations.</span><span>Python, SQL</span></a></li>
-        <li data-tools="Power BI"><a href="https://github.com/tookhan1/powerbi-retail-analytics" target="_blank" rel="noopener"><strong>Power BI Retail Analytics</strong><span>Multi-page Power BI report on a hand-built star schema, reconciled to source at a $0.00 delta.</span><span>Power BI</span></a></li>
-        <li data-tools="Excel"><a href="https://github.com/tookhan1/Excel-QSR-Data-Analysis-v2" target="_blank" rel="noopener"><strong>Excel QSR Data Analysis v2</strong><span>Power Query ETL, Excel 365 LAMBDA KPIs, slicer-synced PivotCharts and an executive PowerPoint deck.</span><span>Excel</span></a></li>
-        <li data-tools="Tableau"><a href="https://github.com/tookhan1/Tableau-Dashboards" target="_blank" rel="noopener"><strong>Tableau Dashboards</strong><span>Regional profitability, category performance, KPI drill-downs, and Airbnb pricing and listing trends.</span><span>Tableau</span></a></li>
+        <li data-tools="Python,SQL"><a href="https://github.com/tookhan1/Retail-QBR-Builder" target="_blank" rel="noopener"><strong>Retail QBR Builder</strong><span>Turns three retail CSVs into a checked business review, with file checks, join audits, and PowerPoint and Excel export.</span><span>Python, SQL</span></a></li>
+        <li data-tools="TypeScript"><a href="https://github.com/tookhan1/Promo-Lift-Simulator" target="_blank" rel="noopener"><strong>CPG Promo Lift &amp; Margin Simulator</strong><span>Trade promotion simulator showing profit at every discount from 0% to 40%, with Excel and PowerPoint export.</span><span>TypeScript</span></a></li>
+        <li data-tools="Python,SQL"><a href="https://github.com/tookhan1/CPG-Market-Pulse-Agent" target="_blank" rel="noopener"><strong>CPG Market Pulse</strong><span>Daily CPG and retail news pipeline that removes duplicate stories, tags themes and retailers, and checks its cited links.</span><span>Python, SQL</span></a></li>
+        <li data-tools="Power BI"><a href="https://github.com/tookhan1/powerbi-retail-analytics" target="_blank" rel="noopener"><strong>Power BI Retail Profitability Report</strong><span>Four-page Power BI report on a hand-built star schema, reconciled to source at a $0.00 delta.</span><span>Power BI</span></a></li>
+        <li data-tools="Excel"><a href="https://github.com/tookhan1/Excel-QSR-Data-Analysis-v2" target="_blank" rel="noopener"><strong>Excel QSR Operations Analysis</strong><span>Power Query ETL, Excel 365 LAMBDA KPIs, slicer-synced PivotCharts and an executive PowerPoint deck.</span><span>Excel</span></a></li>
+        <li data-tools="Tableau"><a href="https://github.com/tookhan1/Tableau-Dashboards" target="_blank" rel="noopener"><strong>Tableau Executive Dashboards</strong><span>Regional profitability, category performance, KPI drill-downs, and Airbnb pricing and listing trends.</span><span>Tableau</span></a></li>
         <li data-tools="Power BI"><a href="https://github.com/tookhan1/Power-BI-Dashboard" target="_blank" rel="noopener"><strong>Power BI Survey Breakdown</strong><span>Interactive report analyzing 630 data-professional survey responses across job titles, salary levels, and satisfaction ratings.</span><span>Power BI</span></a></li>
         <li data-tools="Research"><a href="https://github.com/tookhan1/Social-Enterprise-Analysis-Presentation" target="_blank" rel="noopener"><strong>Social Enterprise Analysis</strong><span>Quantitative content analysis of 19 Toronto food &amp; beverage social enterprises, presented directly to RPCC leadership.</span><span>Research</span></a></li>
         <li data-tools="SQL"><a href="https://github.com/tookhan1/SQL-HR-Analysis-Challenge" target="_blank" rel="noopener"><strong>SQL HR Analysis</strong><span>Analysis of 14,999 historical employee records to identify key drivers of high-performer attrition.</span><span>SQL</span></a></li>
