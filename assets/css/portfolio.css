@@ -573,8 +573,25 @@ h2 {
   content: "";
 }
 
-.project:hover .text-link {
+.project:hover .text-link,
+.text-link-live:hover {
   color: var(--accent);
+}
+
+/* A second link on a card sits above the stretched one, so both can be clicked */
+.card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+}
+
+.text-link-live {
+  position: relative;
+  z-index: 1;
+}
+
+.text-link-live::after {
+  content: none;
 }
 
 .score {
