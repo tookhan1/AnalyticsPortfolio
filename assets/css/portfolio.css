@@ -517,19 +517,6 @@ h2 {
   grid-column: span 7;
 }
 
-/* A full-width card: picture beside the text */
-.project-wide {
-  display: grid;
-  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-  grid-column: 1 / -1;
-  gap: clamp(1.5rem, 2.5vw, 2.25rem);
-  align-items: center;
-}
-
-.project-wide h3 {
-  margin-top: 0;
-}
-
 .shot {
   display: block;
   height: clamp(16rem, 29vw, 25.5rem);
@@ -652,119 +639,6 @@ h2 {
 
 .score .lead::before {
   background: var(--accent);
-}
-
-/* Line chart drawn in the page. The labels are text, so they keep their size when it shrinks. */
-.trend {
-  height: auto;
-  padding: clamp(1.25rem, 2.4vw, 2rem);
-}
-
-.trend figcaption {
-  font-size: 1.125rem;
-  font-weight: 600;
-}
-
-.trend-plot {
-  position: relative;
-  height: clamp(12rem, 19vw, 16.5rem);
-  padding: 0 7.75rem 0 3.25rem;
-  margin-top: 1.5rem;
-}
-
-.trend svg {
-  display: block;
-  width: 100%;
-  height: 100%;
-  overflow: visible;
-}
-
-.trend path,
-.trend polyline {
-  fill: none;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  vector-effect: non-scaling-stroke;
-}
-
-.trend-grid {
-  stroke: #2b3850;
-}
-
-.trend-zero {
-  stroke: #5b6d8a;
-}
-
-.trend polyline {
-  stroke: var(--muted);
-  stroke-width: 2px;
-}
-
-.trend polyline.lead {
-  stroke: var(--accent);
-}
-
-.trend-tick,
-.trend-end {
-  position: absolute;
-  top: var(--y);
-  line-height: 1.25;
-  transform: translateY(-50%);
-}
-
-.trend-tick {
-  left: 0;
-  font-size: 0.875rem;
-  color: var(--muted);
-}
-
-.trend-end {
-  left: calc(100% - 6.75rem);
-  font-size: 0.9375rem;
-  color: #cbd5e1;
-}
-
-.trend-end strong {
-  display: block;
-  font-size: 1.25rem;
-  font-weight: 650;
-  color: var(--text);
-}
-
-.trend-end::before {
-  position: absolute;
-  top: calc(50% - 5px);
-  left: calc(-1rem - 5px);
-  width: 10px;
-  height: 10px;
-  content: "";
-  background: var(--muted);
-  border-radius: 50%;
-  box-shadow: 0 0 0 2px var(--stage);
-}
-
-.trend-end.lead::before {
-  background: var(--accent);
-}
-
-.trend .trend-years {
-  display: flex;
-  justify-content: space-between;
-  max-width: none;
-  padding: 0 6.75rem 0 2.25rem;
-  margin-top: 0.6rem;
-  font-size: 0.875rem;
-}
-
-.trend .trend-note {
-  max-width: none;
-  margin-top: 1rem;
-  font-size: 0.8125rem;
-  line-height: 1.5;
-}
-
-.trend-note span {
-  white-space: nowrap;
 }
 
 /* All repositories */
@@ -987,16 +861,11 @@ h2 {
     grid-column: 1 / -1;
   }
 
-  .project-wide {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
   .shot {
     height: clamp(14rem, 62vw, 26rem);
   }
 
-  .score,
-  .trend {
+  .score {
     height: auto;
     min-height: 0;
   }
