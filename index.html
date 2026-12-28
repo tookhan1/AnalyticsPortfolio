@@ -105,6 +105,30 @@
         <p class="scope">Personal and school projects. I don&rsquo;t offer paid consulting.</p>
       </div>
       <div class="projects">
+      <article class="project project-wide">
+        <figure class="shot trend">
+          <figcaption>Canadian supermarkets, change since 2019</figcaption>
+          <div class="trend-plot" role="img" aria-label="Line chart from 2019 to 2026. Dollars spent rose 27.4%, while volume sold rose 9.4% in 2020 and then fell to 5.8% below 2019.">
+            <svg viewBox="0 0 700 400" preserveAspectRatio="none" aria-hidden="true"><path class="trend-grid" d="M0 100H700M0 200H700"/><path class="trend-zero" d="M0 300H700"/><polyline points="0,300.0 100,177.1 200,181.4 300,175.2 400,106.5 500,84.9 600,41.8 700,25.9"/><polyline class="lead" points="0,300.0 100,206.2 200,227.3 300,314.8 400,336.8 500,340.6 600,337.6 700,358.1"/></svg>
+            <span class="trend-tick" style="--y: 25%">+20%</span>
+            <span class="trend-tick" style="--y: 50%">+10%</span>
+            <span class="trend-tick" style="--y: 75%">0%</span>
+            <span class="trend-end" style="--y: 6.5%"><strong>+27.4%</strong>Dollars spent</span>
+            <span class="trend-end lead" style="--y: 89.5%"><strong>−5.8%</strong>Volume sold</span>
+          </div>
+          <p class="trend-years" aria-hidden="true"><span>2019</span><span>2026</span></p>
+          <p class="trend-note">January to October of each year. Volume is sales with store food inflation removed. Adapted from Statistics Canada, Tables <span>20-10-0056-01</span> and <span>18-10-0004-01</span>, December 2026. This does not constitute an endorsement by Statistics Canada of this product.</p>
+        </figure>
+        <div>
+          <h3>Canadian Grocery SQL</h3>
+          <p>Canadian supermarkets are taking in more money but selling less. This project models real Statistics Canada data on prices, sales and inflation as a star schema, then answers five business questions in plain SQL files. Automated tests run on every push, and the build fails if a published figure stops matching the data.</p>
+          <ul class="tags"><li>SQL &amp; dbt</li><li>Star Schema</li></ul>
+          <div class="card-links">
+            <a class="text-link" href="https://github.com/tookhan1/Canadian-Grocery-SQL" target="_blank" rel="noopener">View Project<span class="reader-only">: Canadian Grocery SQL</span></a>
+            <a class="text-link text-link-live" href="https://github.com/tookhan1/Canadian-Grocery-SQL#what-it-found" target="_blank" rel="noopener">Read the Findings</a>
+          </div>
+        </div>
+      </article>
       <article class="project">
         <div class="shot"><img src="images/work/promo-simulator.webp" width="1600" height="1220" loading="lazy" alt="CPG Promo Lift and Margin Simulator Dashboard" /></div>
         <h3>CPG Promo Lift &amp; Margin Simulator</h3>
@@ -177,6 +201,7 @@
       <div class="filters" role="group" aria-label="Filter repositories by tool" hidden><button type="button" data-tool="all" aria-pressed="true">All</button><button type="button" data-tool="Python" aria-pressed="false">Python</button><button type="button" data-tool="SQL" aria-pressed="false">SQL</button><button type="button" data-tool="Power BI" aria-pressed="false">Power BI</button><button type="button" data-tool="Tableau" aria-pressed="false">Tableau</button><button type="button" data-tool="Excel" aria-pressed="false">Excel</button><button type="button" data-tool="TypeScript" aria-pressed="false">TypeScript</button><button type="button" data-tool="R" aria-pressed="false">R</button><button type="button" data-tool="Research" aria-pressed="false">Research</button></div>
       <p class="reader-only" id="repo-count" role="status"></p>
       <ul class="repos">
+        <li data-tools="SQL"><a href="https://github.com/tookhan1/Canadian-Grocery-SQL" target="_blank" rel="noopener"><strong>Canadian Grocery SQL</strong><span>Star schema of Statistics Canada prices, retail sales and inflation in dbt and DuckDB, with five business questions answered in SQL.</span><span>SQL</span></a></li>
         <li data-tools="Python,SQL"><a href="https://github.com/tookhan1/Retail-QBR-Builder" target="_blank" rel="noopener"><strong>Retail QBR Builder</strong><span>Turns three retail CSVs into a checked business review, with file checks, join audits, and PowerPoint and Excel export.</span><span>Python, SQL</span></a></li>
         <li data-tools="TypeScript"><a href="https://github.com/tookhan1/Promo-Lift-Simulator" target="_blank" rel="noopener"><strong>CPG Promo Lift &amp; Margin Simulator</strong><span>Trade promotion simulator showing profit at every discount from 0% to 40%, with Excel and PowerPoint export.</span><span>TypeScript</span></a></li>
         <li data-tools="Python,SQL"><a href="https://github.com/tookhan1/CPG-Market-Pulse" target="_blank" rel="noopener"><strong>CPG Market Pulse</strong><span>Daily CPG and retail news pipeline that removes duplicate stories, tags themes and retailers, and checks its cited links.</span><span>Python, SQL</span></a></li>
