@@ -1,0 +1,25 @@
+# Osama Khan: Analytics Portfolio
+
+The source for my portfolio site: retail and CPG analytics projects in SQL, Python, Power BI, Tableau and Excel.
+
+### [Open the site](https://tookhan1.github.io/AnalyticsPortfolio/)
+
+## Projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Retail QBR Builder](https://github.com/tookhan1/Retail-QBR-Builder) ([live](https://tookhan1.github.io/Retail-QBR-Builder/)) | Turns three retail CSVs into a checked business review, with PowerPoint and Excel export | Python, DuckDB, SQL |
+| [Power BI Retail Profitability](https://github.com/tookhan1/powerbi-retail-analytics) ([PDF](https://github.com/tookhan1/powerbi-retail-analytics/blob/main/docs/retail_analytics_report.pdf)) | Four-page report on a star schema, with row-level security and totals reconciled to the source | Power BI, DAX, Power Query |
+| [Promo Lift & Margin Simulator](https://github.com/tookhan1/Promo-Lift-Simulator) ([live](https://cpg-promo-lift-margin-simulator.ai.studio)) | Tests a trade promotion before it runs, and finds the discount that earns the most | TypeScript, React |
+| [CPG Market Pulse](https://github.com/tookhan1/CPG-Market-Pulse) ([live](https://tookhan1.github.io/CPG-Market-Pulse/)) | A daily dashboard of retail and grocery news | Python, SQLite, GitHub Actions |
+| [Excel QSR Operations Analysis](https://github.com/tookhan1/Excel-QSR-Data-Analysis) | Finds five bad prices that changed which store looked best, then reports the corrected sales | Excel, Power Query |
+
+These are personal and school projects. The retail data in the QBR, Power BI and promotion projects is synthetic.
+
+## Run it on your computer
+
+It is a plain HTML and CSS site with nothing to build. Open `index.html` in a browser.
+
+## Credits
+
+The site grew out of two templates: [Massively by HTML5 UP](https://html5up.net/massively), used under [CCA 3.0](LICENSE.txt), and one by Arda Acar, used under the [MIT license](LICENSE).
