@@ -8,7 +8,7 @@ The source for my portfolio site: retail and CPG analytics projects in SQL, Pyth
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [Canadian Grocery SQL](https://github.com/tookhan1/Canadian-Grocery-SQL) | Models Statistics Canada prices, sales and inflation as a tested star schema, and answers five business questions | SQL, dbt, DuckDB |
+| [Canadian Grocery SQL](https://github.com/tookhan1/Canadian-Grocery-SQL) | Models Statistics Canada prices, sales and inflation as a tested star schema, and answers five business questions in SQL and a six-page Power BI report | SQL, dbt, DuckDB, Power BI |
 | [Retail QBR Builder](https://github.com/tookhan1/Retail-QBR-Builder) ([live](https://tookhan1.github.io/Retail-QBR-Builder/)) | Turns three retail CSVs into a checked business review, with PowerPoint and Excel export | Python, DuckDB, SQL |
 | [Power BI Retail Profitability](https://github.com/tookhan1/powerbi-retail-analytics) ([PDF](https://github.com/tookhan1/powerbi-retail-analytics/blob/main/docs/retail_analytics_report.pdf)) | Four-page report on a star schema, with row-level security and totals reconciled to the source | Power BI, DAX, Power Query |
 | [Promo Lift & Margin Simulator](https://github.com/tookhan1/Promo-Lift-Simulator) ([live](https://cpg-promo-lift-margin-simulator.ai.studio)) | Tests a trade promotion before it runs, and finds the discount that earns the most | TypeScript, React |
